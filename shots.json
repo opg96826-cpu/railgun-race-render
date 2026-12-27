@@ -1,0 +1,412 @@
+{
+  "duration": 849.0,
+  "width": 3840,
+  "height": 2160,
+  "fps": 30,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "railgun_usnavy_2008",
+        "js_asuka_railgun",
+        "uss_zumwalt_ddg1000",
+        "uss_iowa_turret",
+        "onr_railgun_02",
+        "uss_arleigh_burke"
+      ],
+      "target": "railgun_usnavy_2008",
+      "year": {
+        "text": "2008",
+        "at": 1.1
+      },
+      "sub": "Dahlgren, Virginia  \u00b7  Yokosuka, Japan"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "railgun_usnavy_2008",
+      "label": "ONR 32-MJ Electromagnetic Railgun \u2014 Dahlgren Test",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 40.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "uss_iowa_broadside",
+          "label": "USS Iowa 16-in guns"
+        },
+        {
+          "img": "onr_railgun_01",
+          "label": "ONR Dahlgren range"
+        }
+      ],
+      "lines": [
+        {
+          "text": "No gunpowder required",
+          "at": 46.0
+        },
+        {
+          "text": "Mach 6+ metal slug",
+          "at": 61.0
+        },
+        {
+          "text": "100+ nautical miles",
+          "at": 72.0
+        }
+      ],
+      "foot": "Electricity replaces 700 years of cordite"
+    },
+    {
+      "type": "year",
+      "start": 90.0,
+      "in": "cut",
+      "image": "js_asuka_railgun",
+      "year": {
+        "text": "2023",
+        "at": 108.7,
+        "side": "right",
+        "info": "Japan fires railgun from a ship at sea"
+      },
+      "foot": "US halted in 2021 \u2014 Tokyo doubled down"
+    },
+    {
+      "type": "title",
+      "start": 125.0,
+      "in": "bfly",
+      "title": "THE RAILGUN RACE",
+      "sub": "U.S. Navy  vs.  Japan",
+      "at": 125.2,
+      "sub_at": 127.5
+    },
+    {
+      "type": "living",
+      "start": 142.0,
+      "in": "cut",
+      "image": "uss_iowa_turret",
+      "label": "WWII Naval Artillery \u2014 Cheap Shells, Deep Magazines",
+      "label_at": 144.5,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 158.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "uss_arleigh_burke",
+          "label": "Arleigh Burke VLS"
+        },
+        {
+          "img": "uss_barry_tomahawk",
+          "label": "Tomahawk launch"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Missiles: $2M-$10M ea",
+          "at": 174.0
+        },
+        {
+          "text": "~90 VLS cells per ship",
+          "at": 184.0
+        },
+        {
+          "text": "Cannot reload at sea",
+          "at": 191.0
+        }
+      ],
+      "foot": "Modern fleet defense faced a losing math"
+    },
+    {
+      "type": "living",
+      "start": 215.0,
+      "in": "cut",
+      "image": "railgun_dahlgren_2007",
+      "label": "Lorentz Force \u2014 Parallel Rails & Pulsed Current",
+      "label_at": 218.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "title",
+      "start": 252.0,
+      "in": "bfly",
+      "title": "32 MEGAJOULES",
+      "sub": "BAE Systems, General Atomics & USS Zumwalt",
+      "at": 252.2,
+      "sub_at": 254.5
+    },
+    {
+      "type": "year",
+      "start": 282.0,
+      "in": "cut",
+      "image": "railgun_dahlgren_2010",
+      "year": {
+        "text": "2010",
+        "at": 297.8,
+        "side": "left",
+        "info": "World-record 33-MJ shot at Dahlgren"
+      },
+      "foot": "Equal to a 32-ton train at 100 mph"
+    },
+    {
+      "type": "plates",
+      "start": 304.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "bae_railgun_02",
+          "ring_at": 304.9
+        },
+        {
+          "img": "bae_railgun_03",
+          "ring_at": 305.5
+        },
+        {
+          "img": "bae_railgun_crane",
+          "ring_at": 306.1
+        }
+      ],
+      "card": {
+        "head": "TWO RIVALS, ONE TARGET",
+        "at": 305.0,
+        "lines": [
+          "BAE Systems & General Atomics",
+          "10 rounds per minute goal",
+          "100+ nautical mile range"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 318.0,
+      "in": "cut",
+      "image": "uss_zumwalt_ddg1000",
+      "label": "USS Zumwalt (DDG-1000) \u2014 78 MW Integrated Power",
+      "label_at": 320.0,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 345.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "uss_zumwalt_1",
+          "label": "DDG-1000 stealth hull"
+        },
+        {
+          "img": "uss_zumwalt_model",
+          "label": "Zumwalt design model"
+        }
+      ],
+      "lines": [
+        {
+          "text": "78 MW ship power grid",
+          "at": 347.0
+        },
+        {
+          "text": "$1M gun shells canceled",
+          "at": 356.0
+        },
+        {
+          "text": "Railgun seen as savior",
+          "at": 365.0
+        }
+      ],
+      "foot": "Built for the electric weapons of tomorrow"
+    },
+    {
+      "type": "title",
+      "start": 375.0,
+      "in": "bfly",
+      "title": "PHYSICS FIGHTS BACK",
+      "sub": "Melting Rails, Capacitors & Budget Reality",
+      "at": 375.2,
+      "sub_at": 377.5
+    },
+    {
+      "type": "living",
+      "start": 388.0,
+      "in": "cut",
+      "image": "ga_railgun_tested",
+      "label": "General Atomics Prototype \u2014 Millions of Amperes",
+      "label_at": 390.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 412.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "ga_railgun_2012",
+          "label": "GA 32-MJ launcher"
+        },
+        {
+          "img": "uss_zumwalt_bath",
+          "label": "Bath Iron Works hull"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Arc gouging eats rails",
+          "at": 414.0
+        },
+        {
+          "text": "Capacitors fill decks",
+          "at": 430.0
+        },
+        {
+          "text": "HVP fits 5-in guns",
+          "at": 455.0
+        }
+      ],
+      "foot": "Power density broke barrels in dozens of shots"
+    },
+    {
+      "type": "year",
+      "start": 498.0,
+      "in": "cut",
+      "image": "onr_railgun_02",
+      "year": {
+        "text": "2021",
+        "at": 504.6,
+        "side": "right",
+        "info": "US Navy requests $0 for FY2022 railgun"
+      },
+      "foot": "Over $500M spent \u2014 pivoted to hypersonics"
+    },
+    {
+      "type": "title",
+      "start": 520.0,
+      "in": "bfly",
+      "title": "TOKYO DOUBLES DOWN",
+      "sub": "ATLA's Compact 10-MJ Strategy",
+      "at": 520.2,
+      "sub_at": 522.5
+    },
+    {
+      "type": "living",
+      "start": 532.0,
+      "in": "cut",
+      "image": "jgsdf_railgun_02",
+      "label": "Japan ATLA Railgun \u2014 Compact 40mm Prototype",
+      "label_at": 533.8,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 585.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "jgsdf_railgun_01",
+          "label": "Lorentz force diagram"
+        },
+        {
+          "img": "js_asuka_profile",
+          "label": "JMSDF test ship Asuka"
+        }
+      ],
+      "lines": [
+        {
+          "text": "~10 MJ vs US 32 MJ",
+          "at": 602.0
+        },
+        {
+          "text": "2,200 m/s tungsten dart",
+          "at": 625.6
+        },
+        {
+          "text": "120+ shots barrel life",
+          "at": 656.5
+        }
+      ],
+      "foot": "Less energy per shot saved the rails"
+    },
+    {
+      "type": "living",
+      "start": 668.0,
+      "in": "cut",
+      "image": "js_asuka_ship",
+      "label": "JS Asuka (ASE-6102) \u2014 First Sea-Based Railgun Trials",
+      "label_at": 669.5,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 735.0,
+      "in": "cut",
+      "image": "onr_railgun_01",
+      "year": {
+        "text": "2025",
+        "at": 737.0,
+        "side": "left",
+        "info": "Enclosed turret spotted aboard JS Asuka"
+      },
+      "foot": "Next hurdle: 30,000-G guidance & ship power"
+    },
+    {
+      "type": "postcard",
+      "start": 760.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "js_asuka_railgun",
+          "label": "ATLA enclosed turret"
+        },
+        {
+          "img": "uss_zumwalt_ddg1000",
+          "label": "USN stealth power"
+        }
+      ],
+      "lines": [
+        {
+          "text": "US won raw power",
+          "at": 791.3
+        },
+        {
+          "text": "Japan reached open sea",
+          "at": 818.8
+        },
+        {
+          "text": "700 yrs of powder end",
+          "at": 836.1
+        }
+      ],
+      "foot": "Europe joins Japan \u2014 lightning goes naval"
+    },
+    {
+      "type": "endcard",
+      "start": 838.0,
+      "in": "tvoff",
+      "title": "THE RAILGUN RACE",
+      "sub": "After 700 Years of Gunpowder \u2014 Lightning at Sea"
+    }
+  ]
+}
